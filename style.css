@@ -1,0 +1,39 @@
+body {
+    background-color: #b0d5ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.contenedor {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.codigo {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.digito {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    text-align: center;
+}
+
+button {
+    padding: 10px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
