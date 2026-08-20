@@ -1,4 +1,4 @@
-let digitos = document.querySelectorAll(".digito");
+let digitos = document.querySelectorAll("digito");
 let ingresar = document.getElementById("ingresar");
 let borrar = document.getElementById("borrar");
 
